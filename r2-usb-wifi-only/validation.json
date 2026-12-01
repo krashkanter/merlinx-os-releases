@@ -1,0 +1,35 @@
+{
+  "release": "lineage-24.0-20261117-server-r2",
+  "device_tested": false,
+  "boot": {
+    "sha256": "c6177e790e68a6d943f41943dfb81795fe80bdafb305db673ad6e8d7fb797b37",
+    "official_boot_sha256": "3e53d2414b87f018dedfd10910e020227d19554699df130572db01508efd9ac2",
+    "ramdisk_dtb_header": "Identical to the official boot image",
+    "kernel_image_sha256": "e151234dd620da233a2179af3368b5a6166535c4df8b2c01995e58f855d15e0f",
+    "embedded_config_equals_published_config": true,
+    "config_added": [
+      "CONFIG_USB_RTL8152=y"
+    ],
+    "config_removed": [
+      "# CONFIG_USB_RTL8152 is not set"
+    ],
+    "container_options_present": 48,
+    "avb": "Unsigned (NONE) footer verified"
+  },
+  "system_ext": {
+    "sha256": "5e3298a481313c46a96193fad2cb1435be69da755fecdb893955bf61c35710a7",
+    "base_sha256": "f47564f279731f1c56a379fa712d6220ac1246bb1624bb30bbcd4b1db3fd6177",
+    "existing_entries_preserved": 3637,
+    "added": {
+      "/etc/permissions/merlinx-no-telephony.xml": [
+        "-rw-r--r--",
+        0,
+        0,
+        "8e1ebeb88704342929f030557576e254c2824a71f93eee138380594e63ebf01f"
+      ]
+    },
+    "added_selinux_context": "u:object_r:system_file:s0",
+    "filesystem": "e2fsck -fn clean",
+    "avb": "Unsigned (NONE) footer verified"
+  }
+}

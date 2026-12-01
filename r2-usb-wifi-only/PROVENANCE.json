@@ -1,0 +1,29 @@
+{
+  "release": "lineage-24.0-20261117-server-r2",
+  "device": "merlinx (tested product merlin, MediaTek MT6768)",
+  "base": "lineage-24.0-20261117-nightly-merlinx-signed.zip",
+  "base_sha256": "22a7973fc3b413d7bd7ab23351f806b874772b6505e5f5a7b98c1c3a1e411f97",
+  "official_boot_sha256": "3e53d2414b87f018dedfd10910e020227d19554699df130572db01508efd9ac2",
+  "kernel_source": "https://github.com/LineageOS/android_kernel_xiaomi_mt6768",
+  "kernel_revision": "6fbdf4e6800ab732f8f132cd3eca05b26e357255",
+  "kernel_release": "4.19.325-cip136-st20-g6fbdf4e6800a",
+  "kernel_image_sha256": "e151234dd620da233a2179af3368b5a6166535c4df8b2c01995e58f855d15e0f",
+  "compiler": "Android clang 12.0.5, r416183b, build 7284624; llvm-project c935d99d7cf2016289302412d708641d52d2f7ee",
+  "images": [
+    {
+      "file": "server-boot.img",
+      "bytes": 67108864,
+      "sha256": "c6177e790e68a6d943f41943dfb81795fe80bdafb305db673ad6e8d7fb797b37",
+      "asset": "server-boot.img.gz"
+    },
+    {
+      "file": "system_ext-services.img",
+      "bytes": 582643712,
+      "sha256": "5e3298a481313c46a96193fad2cb1435be69da755fecdb893955bf61c35710a7",
+      "asset": "system_ext-services.img.gz"
+    }
+  ],
+  "build_scope": "Kernel recompiled with CONFIG_USB_RTL8152=y and repacked into the official boot image; one file added to the published system_ext image. Full custom ROM build incomplete and not distributed.",
+  "status": "Built and statically verified on a PC. Never flashed or booted.",
+  "changes_from": "lineage-24.0-20261117-server"
+}
